@@ -30,3 +30,4 @@ assets/
 *.zip
 *.tar.gz
 project_dump*.txt
+docs/
