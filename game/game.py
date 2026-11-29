@@ -243,8 +243,8 @@ class Game:
             hs = self.scene.hotspot_at(pos, self.state) if pos[0] < VIEW_W else None
             if hover_arrow or hs or ui.item_at(pos, self.state, self.inv_scroll):
                 cursor = pygame.SYSTEM_CURSOR_HAND
-            if self.debug and hs and hs.label:
-                ui.draw_tooltip(s, hs.label, pos)  # названия зон видны только по F3
+            if hs and hs.label:
+                ui.draw_tooltip(s, hs.label, pos)  # название под курсором видно всегда, рамки зон только по F3
         pygame.mouse.set_cursor(cursor)
         if self.label_t > 0:
             ui.draw_label(s, self.label)
@@ -294,3 +294,5 @@ class Game:
             self.update(dt)
             self.draw()
             pygame.display.flip()
+
+

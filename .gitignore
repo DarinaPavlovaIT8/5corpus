@@ -31,3 +31,18 @@ assets/
 *.tar.gz
 project_dump*.txt
 docs/
+
+# Исключить все изображения и медиафайлы
+assets/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.ico
+*.mp3
+*.wav
+*.ogg
