@@ -16,3 +16,17 @@ docs/ART_BRIEF.md
 assets/bg/
 assets/items/
 docs/
+
+# Не отправлять картинки, фоны, иконки и временные архивы/дампы
+assets/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.ico
+*.svg
+*.zip
+*.tar.gz
+project_dump*.txt
